@@ -1,0 +1,189 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2c5aa0 !important;
+    text-decoration: none;
+     text-align: center;
+
+}
+
+.cabeza {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c5aa0;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 16px;
+}
+
+.nav a.active {
+    color: #2c5aa0;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #2c5aa0;
+}
+
+
+main {
+    padding: 40px 10%;
+}
+
+.intro, .mision-vision, .equipo {
+    margin-bottom: 50px;
+}
+
+
+.mision-vision {
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.mision, .vision {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 45%;
+    margin: 10px 0;
+}
+
+.mision:hover, .vision:hover {
+    transform: rotateY(15deg) rotateX(5deg) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    background-color: #2c5aa0
+}
+
+.mision:hover h3, .vision:hover h3, .mision:hover p, .vision:hover p {
+    transform: rotateY(-10deg);
+    color: white;
+}
+
+.mision h3, .vision h3 {
+    color: #2c5aa0;
+}
+
+
+.equipo h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.equipo {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.miembros {
+    display: flex;
+    justify-content: center; 
+    flex-wrap: wrap;         
+    gap: 20px;               
+}
+
+.miembro {
+    width: 220px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    cursor: pointer;
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    
+}
+
+.miembro img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+   
+}
+
+.miembro:hover {
+    transform: rotateY(15deg) rotateX(5deg) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.miembro:hover img {
+    transform: rotateY(-10deg);
+}
+
+.miembro h4 {
+    margin: 8px 0 4px;
+    font-size: 16px;
+}
+
+.miembro p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+footer {
+    background-color: #2c5aa0;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+.carousel-wrapper {
+      max-width: 900px;
+      margin: 40px auto;
+    }
+
+   
+    #carouselExample .carousel-inner img {
+      height: 450px;           
+      object-fit: cover;       
+      border-radius: 15px;      
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+
+    #carouselExample .carousel-control-prev-icon,
+    #carouselExample .carousel-control-next-icon {
+      filter: invert(1);
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 20px;
+      border-radius: 50%;
+    }
+#carouselExample {
+    margin-top: 80px;  
+}
